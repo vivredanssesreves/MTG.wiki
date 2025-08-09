@@ -1,1 +1,1 @@
-[text](url)
+[how to launch](https://github.com/vivredanssesreves/MTG/wiki/how-to-launch)
